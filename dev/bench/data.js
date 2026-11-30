@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796060924981,
+  "lastUpdate": 1796060929428,
   "repoUrl": "https://github.com/noir-lang/mul-div",
   "entries": {
     "ACIR Opcodes": [
@@ -3561,6 +3561,105 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/noir-lang/mul-div/commit/27f20ebdc90f1725a874a71de6535eedf8fa9531"
         },
         "date": 1794513403957,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "bench_u128_mul_div_ceil",
+            "value": 276,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u128_mul_div_floor",
+            "value": 258,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u128_mul_div_rem",
+            "value": 260,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_ceil",
+            "value": 93,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_floor",
+            "value": 53,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_rem",
+            "value": 58,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_ceil",
+            "value": 93,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_floor",
+            "value": 53,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_rem",
+            "value": 58,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_ceil",
+            "value": 93,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_floor",
+            "value": 53,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_rem",
+            "value": 58,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_ceil",
+            "value": 93,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_floor",
+            "value": 53,
+            "unit": "opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_rem",
+            "value": 58,
+            "unit": "opcodes"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "olehmisar@gmail.com",
+            "name": "Oleh Misarosh",
+            "username": "olehmisar"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": false,
+          "id": "fdb31a640242f05ad19a4a913d5dee9fb9240b8f",
+          "message": "chore: bump version in README on release (#19)\n\n* chore: bump version in README on release\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Update mul_div dependency to v0.1.0-rc.2\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Tom French <15848336+TomAFrench@users.noreply.github.com>",
+          "timestamp": "2026-11-30T17:47:26Z",
+          "tree_id": "978fa98d90c012f03ab0ec42edb615efd82947a3",
+          "url": "https://github.com/noir-lang/mul-div/commit/fdb31a640242f05ad19a4a913d5dee9fb9240b8f"
+        },
+        "date": 1796060929413,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
