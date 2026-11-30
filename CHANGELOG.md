@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.0](https://github.com/noir-lang/mul-div/compare/v0.1.0-rc.2...v0.1.0) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* Remove stale release-as pin and prerelease flag ([#25](https://github.com/noir-lang/mul-div/issues/25)) ([cc81c10](https://github.com/noir-lang/mul-div/commit/cc81c10ede3ffd7dd27f4dec21a6b0c8773c5c82))
+
 ## [0.1.0-rc.2](https://github.com/noir-lang/mul-div/compare/v0.1.0-rc.1...v0.1.0-rc.2) (2026-11-12)
 
 
