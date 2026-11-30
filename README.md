@@ -22,7 +22,7 @@ Add `mul_div` to your `Nargo.toml`:
 
 ```toml
 [dependencies]
-mul_div = { git = "https://github.com/noir-lang/mul-div", tag = "v0.1.0-rc.2" }
+mul_div = { git = "https://github.com/noir-lang/mul-div", tag = "v0.1.0" }
 ```
 
 <!-- x-release-please-end -->
