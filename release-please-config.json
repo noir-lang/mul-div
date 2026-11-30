@@ -14,7 +14,8 @@
           "path": "README.md"
         }
       ],
-      "prerelease": true
+      "prerelease": true,
+      "release-as": "0.1.0-rc.2"
     }
   },
   "plugins": [
