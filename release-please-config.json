@@ -13,9 +13,7 @@
           "type": "generic",
           "path": "README.md"
         }
-      ],
-      "prerelease": true,
-      "release-as": "0.1.0-rc.2"
+      ]
     }
   },
   "plugins": [
