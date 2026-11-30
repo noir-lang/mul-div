@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796060929428,
+  "lastUpdate": 1796061054987,
   "repoUrl": "https://github.com/noir-lang/mul-div",
   "entries": {
     "ACIR Opcodes": [
@@ -1168,6 +1168,105 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/noir-lang/mul-div/commit/fdb31a640242f05ad19a4a913d5dee9fb9240b8f"
         },
         "date": 1796060921721,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "bench_u128_mul_div_ceil.json/main",
+            "value": 46,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u128_mul_div_floor.json/main",
+            "value": 34,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u128_mul_div_rem.json/main",
+            "value": 35,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_ceil.json/main",
+            "value": 39,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_floor.json/main",
+            "value": 20,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u16_mul_div_rem.json/main",
+            "value": 21,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_ceil.json/main",
+            "value": 39,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_floor.json/main",
+            "value": 20,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u32_mul_div_rem.json/main",
+            "value": 21,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_ceil.json/main",
+            "value": 39,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_floor.json/main",
+            "value": 20,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u64_mul_div_rem.json/main",
+            "value": 21,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_ceil.json/main",
+            "value": 39,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_floor.json/main",
+            "value": 20,
+            "unit": "acir_opcodes"
+          },
+          {
+            "name": "bench_u8_mul_div_rem.json/main",
+            "value": 21,
+            "unit": "acir_opcodes"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "15848336+TomAFrench@users.noreply.github.com",
+            "name": "Tom French",
+            "username": "TomAFrench"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "cc81c10ede3ffd7dd27f4dec21a6b0c8773c5c82",
+          "message": "chore: remove stale release-as pin and prerelease flag (#25)\n\nRelease-As: 0.1.0",
+          "timestamp": "2026-11-30T17:50:24Z",
+          "tree_id": "472da38cb420cb964fce9b800f9577810ebc4087",
+          "url": "https://github.com/noir-lang/mul-div/commit/cc81c10ede3ffd7dd27f4dec21a6b0c8773c5c82"
+        },
+        "date": 1796061054258,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
